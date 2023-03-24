@@ -1,5 +1,4 @@
 | Command | Permissions | Description
 |-|-|-
-|/astralbooks help|```xml
-astralbooks.commands.help```|Shows all commands
+|/astralbooks help |xmlastralbooks.commands.help|Shows all commands
 |-|-|-

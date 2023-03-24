@@ -1,5 +1,5 @@
 ##  Syntax
-> All commands starts with `/abook <sub-command>`.
+All commands starts with `/abook <sub-command>`.
 
 ## Sub-Commands
 | Command | Permissions | Description
@@ -38,8 +38,8 @@
 
 ## Console Only
 ### Import
-> To import from the old CitizensBooks plugin, install both CitizensBooks and AstralBooks, then use `abook import citizensbooks` in the console. You can remove CitizensBooks after is done.
+To import from the old CitizensBooks plugin, install both CitizensBooks and AstralBooks, then use `abook import citizensbooks` in the console. You can remove CitizensBooks after is done.
 
 ### Convert
-> To convert from one type of database to another, setup both databases in the settings, then use `abook convert <mysql/sqlite/json>` in the console.
-> Example: if you enabled mysql but you previously had json, you should use `abook convert json` to convert json to mysql.
+To convert from one type of database to another, setup both databases in the settings, then use `abook convert <mysql/sqlite/json>` in the console.
+Example: if you enabled mysql but you previously had json, you should use `abook convert json` to convert json to mysql.

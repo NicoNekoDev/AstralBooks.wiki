@@ -1,3 +1,3 @@
-| Command     | Permissions
-|-            |-
-| interaction | astralbooks.commands.interaction
+| Command | Permissions
+|-|-
+| /astralbooks interaction | astralbooks.commands.interaction

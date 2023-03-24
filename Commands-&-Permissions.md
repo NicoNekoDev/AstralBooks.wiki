@@ -33,7 +33,6 @@ All commands starts with `/abook <sub-command>`.
 |`interaction remove block [right/left]`|`astralbooks.command.interaction.remove.block`|Remove a book from a block.
 |`interaction remove entity [right/left]`|`astralbooks.command.interaction.remove.entity`|Remove a book from an entity.
 
-### Dictionary
 > `[variable]` means it's an optional variable `<variable>` means it's an required variable
 
 ## Console Only

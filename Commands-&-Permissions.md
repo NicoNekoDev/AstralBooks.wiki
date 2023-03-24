@@ -1,4 +1,4 @@
 | Command | Permissions | Description
 |-|-|-
-|/astralbooks help |xmlastralbooks.commands.help|Show help page
-|/astralbooks help |xmlastralbooks.commands.help|Shows all commands
+|/abook help |xmlastralbooks.commands.help|Show help page
+|/abook npc set [right/left] |xmlastralbooks.commands.npc.set|Set book for npc

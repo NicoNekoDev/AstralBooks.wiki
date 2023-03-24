@@ -1,3 +1,3 @@
 | Command | Permissions | Console Only |
-|-|-
-| /astralbooks help | astralbooks.commands.help | false
+|-|-|
+| /astralbooks help | astralbooks.commands.help | false |

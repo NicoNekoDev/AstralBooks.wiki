@@ -3,8 +3,7 @@ All commands starts with `/abook <sub-command>`.
 
 ## Sub-Commands
 ### Dictionary
-`[variable]` means it's an optional variable
-`<variable>` means it's an required variable
+`[variable]` means it's an optional variable `<variable>` means it's an required variable
 | Command | Permissions | Description
 |-|-|-
 |`help`|`astralbooks.commands.help`|Shows help page

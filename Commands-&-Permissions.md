@@ -1,3 +1,3 @@
-| Command | Permissions
-|-|-
-| /astralbooks help | astralbooks.commands.help |
+| Command | Permissions | Description
+|-|-|-
+| /astralbooks help | astralbooks.commands.help | Shows all commands

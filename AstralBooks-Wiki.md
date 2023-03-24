@@ -1,4 +1,3 @@
-# AstralBooks Wiki
 Welcome to the AstralBooks wiki! Here you can find the most important information about the plugin.
 
 The latest downloads can be found on [SpigotMC](https://www.spigotmc.org/resources/astralbooks-a-book-for-everything.37465/)

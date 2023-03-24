@@ -4,7 +4,7 @@ All commands starts with `/abook <sub-command>`.
 ## Sub-Commands
 | Command | Permissions | Description
 |-|-|-
-|`help`|`astralbooks.commands.help`|Shows help page
+|`help [page]`|`astralbooks.commands.help`|Shows help page
 |`npc`|`astralbooks.command.npc`|Main `npc` sub-command.
 |`npc set [right/left]`|`astralbooks.command.npc.set`|Set a book to an NPC
 |`npc remove [right/left]`|`astralbooks.command.npc.remove`|Removes the book from an NPC
@@ -19,6 +19,19 @@ All commands starts with `/abook <sub-command>`.
 |`forceopen <filter name> <player>`|`astralbooks.command.forceopen`|Forces one or more players to open a specific book.
 |`filter`|`astralbooks.command.filter`|Main `filter` sub-command.
 |`filter set <filter name>`|`astralbooks.command.filter.set`|Sets an filter book.
+|`filter remove <filter name`|`astralbooks.command.filter.remove`|Removes an filter book.
+|`filter getbook <filter name`|`astralbooks.command.filter.getbook`|Gets the book from an filter.
+|`filter list [page]`|`astralbooks.command.filter.list`|Shows all filter books.
+|`actionitem` or `ai`|`astralbooks.command.actionitem`|Main `actionitem` sub-command.
+|`ai set <filter name> [right/left]`|`astralbooks.command.actionitem.set`|Puts a filter book on the item you hold.
+|`ai remove [right/left]`|`astralbooks.command.actionitem.remove`|Removes the filter from the item you hold.
+|`interaction`|`astralbooks.command.interaction`|Main `interaction` sub-command.
+|`interaction set`|`astralbooks.command.interaction.set`|Main `interaction set` sub-command.
+|`interaction set block [right/left]`|`astralbooks.command.interaction.set.block`|Apply a book on a block.
+|`interaction set entity [right/left]`|`astralbooks.command.interaction.set.entity`|Apply a book on an entity.
+|`interaction remove`|`astralbooks.command.interaction.remove`|Main `interaction remove` sub-command.
+|`interaction remove block [right/left]`|`astralbooks.command.interaction.remove.block`|Remove a book from a block.
+|`interaction remove entity [right/left]`|`astralbooks.command.interaction.remove.entity`|Remove a book from an entity.
 
 ### Dictionary
 `[variable]` means it's an optional variable `<variable>` means it's an required variable

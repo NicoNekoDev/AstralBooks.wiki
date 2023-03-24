@@ -2,8 +2,6 @@
 All commands starts with `/abook <sub-command>`.
 
 ## Sub-Commands
-### Dictionary
-`[variable]` means it's an optional variable `<variable>` means it's an required variable
 | Command | Permissions | Description
 |-|-|-
 |`help`|`astralbooks.commands.help`|Shows help page
@@ -14,3 +12,6 @@ All commands starts with `/abook <sub-command>`.
 |`closebook <author> <title>`|`astralbooks.command.closebook`|Makes a writable book to be a written book.
 |`reload`|`astralbooks.command.reload`|Reloads the plugin.
 |`setcmd <command> <filter name> [permission]`|`astralbooks.command.setcmd`|Sets a new command that can be executed by players.
+
+### Dictionary
+`[variable]` means it's an optional variable `<variable>` means it's an required variable

@@ -41,4 +41,5 @@ To import from the old CitizensBooks plugin, install both CitizensBooks and Astr
 
 ### Convert
 To convert from one type of database to another, setup both databases in the settings, then use `abook convert <mysql/sqlite/json>` in the console.
+
 Example: if you enabled mysql but you previously had json, you should use `abook convert json` to convert json to mysql.

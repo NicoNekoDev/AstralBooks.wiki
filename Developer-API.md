@@ -1,4 +1,4 @@
-## Working with filters
+### Working with filters
 The plugin was created to save custom books and allow other plugins to get/put/edit/delete them.
 
 ```java
@@ -25,7 +25,7 @@ public class MainClass extends JavaPlugin {
 }
 ```
 
-## Working with events
+### Working with events
 For now AstralBooks only have one event `BookNPCClickEvent`
 
 ```java

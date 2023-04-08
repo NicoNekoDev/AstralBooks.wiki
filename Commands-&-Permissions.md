@@ -4,7 +4,10 @@ All commands starts with `/abook <sub-command>`.
 ## Sub-Commands
 | Command | Permissions | Description
 |-|-|-
-|`help [page]`|`astralbooks.commands.help`|Shows help page
+|`help [page]`|`astralbooks.command.help`|Shows help page
+|`security`|`astralbooks.command.security`|Main `security` sub-command.
+|`security list <*/player> [page]`|`astralbooks.command.security.list`|List all books created by a player or all players.
+|`security getbook <player> <timestamp>`|`astralbooks.command.security.getbook`|Get the book a player has created.
 |`npc`|`astralbooks.command.npc`|Main `npc` sub-command.
 |`npc set [right/left]`|`astralbooks.command.npc.set`|Set a book to an NPC
 |`npc remove [right/left]`|`astralbooks.command.npc.remove`|Removes the book from an NPC

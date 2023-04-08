@@ -38,6 +38,13 @@ All commands starts with `/abook <sub-command>`.
 
 > `[variable]` means it's an optional variable `<variable>` means it's an required variable
 
+## Outside Permissions
+
+|Permissions | Description
+|-|-
+|`astralbooks.nojoinbook`|Players that have this permission won't receive the join book.
+|`astralbooks.notify`|Players that have this permission will receive a message if an update is found.
+
 ## Console Only
 ### Import
 To import from the old CitizensBooks plugin, install both CitizensBooks and AstralBooks, then use `abook import citizensbooks` in the console. You can remove CitizensBooks after is done.
